@@ -144,8 +144,6 @@ End-to-end spam detection system across SMS and email using NLP, served via Fast
 <h3 align="center">Programming Languages</h3>
 <p align="center">
   <kbd>&nbsp;<img src="./assets/tech/python.svg" width="64" height="64" alt="Python"/><br/><b>Python</b>&nbsp;</kbd>&nbsp;&nbsp;
-  <kbd>&nbsp;<img src="./assets/tech/dart.svg" width="64" height="64" alt="Dart"/><br/><b>Dart</b>&nbsp;</kbd>&nbsp;&nbsp;
-  <kbd>&nbsp;<img src="./assets/tech/javascript.svg" width="64" height="64" alt="JavaScript"/><br/><b>JavaScript</b>&nbsp;</kbd>
 </p>
 
 <br/>
@@ -163,9 +161,8 @@ End-to-end spam detection system across SMS and email using NLP, served via Fast
 
 <br/>
 
-<h3 align="center"> AI Security &amp; Red Teaming</h3>
+<h3 align="center"> AI Security</h3>
 <p align="center">
-  <kbd>&nbsp;<img src="./assets/tech/azure.svg" width="64" height="64" alt="PyRIT"/><br/><b>PyRIT</b>&nbsp;</kbd>&nbsp;&nbsp;
   <kbd>&nbsp;<img src="./assets/tech/nvidia-nemotron.svg" width="64" height="64" alt="NeMo Guardrails"/><br/><b>NeMo Guardrails</b>&nbsp;</kbd>&nbsp;&nbsp;
 
 </p>
@@ -207,13 +204,31 @@ End-to-end spam detection system across SMS and email using NLP, served via Fast
 
 <br/>
 
-<h3 align="center"> Backend, APIs &amp; Mobile</h3>
+<h3 align="center"> Backend, APIs </h3>
 <p align="center">
   <kbd>&nbsp;<img src="./assets/tech/streamlit.svg" width="64" height="64" alt="Streamlit"/><br/><b>Streamlit</b>&nbsp;</kbd>&nbsp;&nbsp;
   <kbd>&nbsp;<img src="./assets/tech/FastAPI.svg" width="64" height="64" alt="FastAPI"/><br/><b>FastAPI</b>&nbsp;</kbd>&nbsp;&nbsp;
+</p>
+<br>
+
+---
+
+## AI-Assisted Prototyping & Supporting Stack
+
+<h3 align="center"> Programming Languages </h3>
+<p align="center">
+  <kbd>&nbsp;<img src="./assets/tech/dart.svg" width="64" height="64" alt="Dart"/><br/><b>Dart</b>&nbsp;</kbd>&nbsp;&nbsp;
+  <kbd>&nbsp;<img src="./assets/tech/javascript.svg" width="64" height="64" alt="JavaScript"/><br/><b>JavaScript</b>&nbsp;</kbd>
+</p>
+<h3 align="center"> Mobile </h3>
+<p align="center">
   <kbd>&nbsp;<img src="./assets/tech/flutter.svg" width="64" height="64" alt="Flutter"/><br/><b>Flutter</b>&nbsp;</kbd>
 </p>
 
+<h3 align="center"> Red Teaming </h3>
+<p align="center">
+  <kbd>&nbsp;<img src="./assets/tech/azure.svg" width="64" height="64" alt="PyRIT"/><br/><b>PyRIT</b>&nbsp;</kbd>&nbsp;&nbsp;
+</p>
 
 ---
 
