@@ -152,7 +152,7 @@ End-to-end spam detection system across SMS and email using NLP, served via Fast
 <p align="center">
   <kbd>&nbsp;<img src="./assets/tech/langchain.svg" width="64" height="64" alt="LangChain"/><br/><b>LangChain</b>&nbsp;</kbd>&nbsp;&nbsp;
   <kbd>&nbsp;<img src="./assets/tech/langgraph.svg" width="64" height="64" alt="LangGraph"/><br/><b>LangGraph</b>&nbsp;</kbd>&nbsp;&nbsp;
-  <kbd>&nbsp;<img src="./assets/tech/n8n.svg" width="64" height="64" alt="n8n"/><br/><b>n8n</b>&nbsp;</kbd>
+  <kbd>&nbsp;<img src="./assets/tech/n8n.svg" width="64" height="64" alt="n8n"/><br/><b>n8n</b>&nbsp;</kbd>&nbsp;&nbsp;
   <kbd>&nbsp;<img src="./assets/tech/flashrank.svg" width="64" height="64" alt="FlashRank"/><br/><b>FlashRank</b>&nbsp;</kbd>&nbsp;&nbsp;
   <kbd>&nbsp;<img src="./assets/tech/openai.svg" width="64" height="64" alt="OpenAI"/><br/><b>OpenAI</b>&nbsp;</kbd>&nbsp;&nbsp;
   <kbd>&nbsp;<img src="./assets/tech/gemini.svg" width="64" height="64" alt="Gemini"/><br/><b>Gemini</b>&nbsp;</kbd>&nbsp;&nbsp;
@@ -206,7 +206,6 @@ End-to-end spam detection system across SMS and email using NLP, served via Fast
 
 <h3 align="center"> Backend, APIs </h3>
 <p align="center">
-  <kbd>&nbsp;<img src="./assets/tech/streamlit.svg" width="64" height="64" alt="Streamlit"/><br/><b>Streamlit</b>&nbsp;</kbd>&nbsp;&nbsp;
   <kbd>&nbsp;<img src="./assets/tech/FastAPI.svg" width="64" height="64" alt="FastAPI"/><br/><b>FastAPI</b>&nbsp;</kbd>&nbsp;&nbsp;
 </p>
 <br>
@@ -220,9 +219,10 @@ End-to-end spam detection system across SMS and email using NLP, served via Fast
   <kbd>&nbsp;<img src="./assets/tech/dart.svg" width="64" height="64" alt="Dart"/><br/><b>Dart</b>&nbsp;</kbd>&nbsp;&nbsp;
   <kbd>&nbsp;<img src="./assets/tech/javascript.svg" width="64" height="64" alt="JavaScript"/><br/><b>JavaScript</b>&nbsp;</kbd>
 </p>
-<h3 align="center"> Mobile </h3>
+<h3 align="center"> Mobile &amp; Prototyping UI </h3>
 <p align="center">
-  <kbd>&nbsp;<img src="./assets/tech/flutter.svg" width="64" height="64" alt="Flutter"/><br/><b>Flutter</b>&nbsp;</kbd>
+  <kbd>&nbsp;<img src="./assets/tech/flutter.svg" width="64" height="64" alt="Flutter"/><br/><b>Flutter</b>&nbsp;</kbd>&nbsp;&nbsp;
+  <kbd>&nbsp;<img src="./assets/tech/streamlit.svg" width="64" height="64" alt="Streamlit"/><br/><b>Streamlit</b>&nbsp;</kbd>&nbsp;&nbsp;
 </p>
 
 <h3 align="center"> Red Teaming </h3>
